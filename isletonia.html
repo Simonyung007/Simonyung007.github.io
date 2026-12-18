@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Isletonia | Simon Yung</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        header {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 42px;
+        }
+
+        header p {
+            margin: 8px 0;
+            color: #ddd;
+        }
+
+        section {
+            max-width: 900px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        h2 {
+            border-bottom: 2px solid #333;
+            padding-bottom: 8px;
+            margin-top: 40px;
+        }
+
+        h3 {
+            margin-bottom: 5px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .cover {
+            display: block;
+            width: 100%;
+            max-width: 630px;
+            margin: 0 auto 30px;
+            border-radius: 8px;
+        }
+
+        .project-info {
+            background-color: #e8e8e8;
+            padding: 20px;
+            border-left: 4px solid #333;
+            border-radius: 4px;
+        }
+
+        .project-info p {
+            margin: 5px 0;
+        }
+
+        .game-loop {
+            background-color: #e8e8e8;
+            padding: 20px;
+            text-align: center;
+            font-weight: bold;
+            border-radius: 6px;
+        }
+
+        .screenshots {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .screenshots figure {
+            margin: 0;
+            text-align: center;
+        }
+
+        .screenshots img {
+            width: 100%;
+            height: auto;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        figcaption {
+            font-size: 14px;
+            color: #555;
+            margin-top: 5px;
+        }
+
+        .play-link {
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: #333;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .play-link:hover {
+            background-color: #555;
+        }
+
+        footer {
+            background-color: #222;
+            text-align: center;
+            padding: 20px;
+            color: white;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+
+            .screenshots {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 12px;
+            }
+
+            header h1 {
+                font-size: 32px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Isletonia</h1>
+
+        <p>Turn-Based 4X Strategy | Fantasy</p>
+
+        <p>Game Project Studio 2 — BerSerKer Studios</p>
+
+    </header>
+
+    <section>
+
+        <img class="cover"
+             src="images/isletonia/cover.png"
+             alt="Isletonia Cover">
+
+        <div class="project-info">
+
+            <p><strong>Engine:</strong> Unity 6</p>
+
+            <p><strong>Language:</strong> C#</p>
+
+            <p><strong>Platform:</strong> Android</p>
+
+            <p><strong>Project:</strong> Game Project Studio 2</p>
+
+            <p><strong>Team Size:</strong> 3 Members</p>
+
+            <p><strong>Role:</strong>
+                Tech Lead & Technical Artist
+            </p>
+
+        </div>
+
+
+        <!-- Overview -->
+
+        <h2>Overview</h2>
+
+        <p>
+            Isletonia is a mobile turn-based 4X fantasy
+            strategy game set on a hexagonal island occupied
+            by different factions.
+        </p>
+
+        <p>
+            Players choose between Humans, Elves, and
+            Lizardmen, each with different strengths and
+            weaknesses. Players must explore the island,
+            gather resources, expand their territory,
+            develop their faction, and interact with
+            rival factions.
+        </p>
+
+        <p>
+            The objective is to achieve the highest
+            civilization score before the game reaches
+            its turn limit.
+        </p>
+
+
+        <!-- Core Gameplay -->
+
+        <h2>Core Gameplay</h2>
+
+        <p>
+            The gameplay revolves around the four main
+            elements of the 4X strategy genre:
+        </p>
+
+        <ul>
+
+            <li>
+                <strong>Explore:</strong>
+                Discover new areas by moving troops
+                and revealing the fog of war.
+            </li>
+
+            <li>
+                <strong>Expand:</strong>
+                Capture territories and establish
+                new buildings.
+            </li>
+
+            <li>
+                <strong>Exploit:</strong>
+                Gather resources, generate gold,
+                and develop the faction.
+            </li>
+
+            <li>
+                <strong>Exterminate:</strong>
+                Engage rival factions in combat
+                and capture their territories.
+            </li>
+
+        </ul>
+
+        <div class="game-loop">
+
+            Explore → Gather Resources → Expand Territory
+            → Develop Faction → Combat / Diplomacy
+            → End Turn → Repeat
+
+        </div>
+
+
+        <!-- Key Features -->
+
+        <h2>Key Features</h2>
+
+        <ul>
+
+            <li>
+                Hexagonal tile-based exploration
+                and movement.
+            </li>
+
+            <li>
+                Turn-based gameplay with AI-controlled
+                rival factions.
+            </li>
+
+            <li>
+                Three playable factions with
+                different combat characteristics.
+            </li>
+
+            <li>
+                Resource gathering, troop recruitment,
+                and territory capture.
+            </li>
+
+            <li>
+                Faction progression and skill
+                unlocking system.
+            </li>
+
+            <li>
+                Combat and faction diplomacy.
+            </li>
+
+            <li>
+                Fog of war and map exploration.
+            </li>
+
+            <li>
+                Goblin ambush and totem mechanics.
+            </li>
+
+            <li>
+                Automatic checkpoint saving
+                and loading.
+            </li>
+
+        </ul>
+
+
+        <!-- Technical Implementation -->
+
+        <h2>Technical Implementation</h2>
+
+        <h3>Hexagonal Grid System</h3>
+
+        <p>
+            The game uses a hexagonal grid with row-offset
+            coordinates. A dictionary-based tile lookup
+            allows tiles to be retrieved directly using
+            their grid coordinates.
+        </p>
+
+        <p>
+            Each tile stores terrain information,
+            resources, troop occupancy, and building
+            occupancy to support gameplay interactions.
+        </p>
+
+
+        <h3>Movement and Pathfinding</h3>
+
+        <p>
+            The navigation system calculates valid routes
+            between hexagonal tiles while considering
+            movement limits, terrain restrictions,
+            and tile occupancy.
+        </p>
+
+
+        <h3>Turn Management</h3>
+
+        <p>
+            The turn management system controls faction
+            turn order, player action availability,
+            AI turns, and overall match progression.
+        </p>
+
+
+        <h3>Artificial Intelligence</h3>
+
+        <p>
+            AI-controlled factions use a decision-making
+            system to select actions based on their
+            current faction state.
+        </p>
+
+        <p>
+            The AI manages troop movement, resource
+            gathering, territory capture, recruitment,
+            and combat-related actions. Goblins also
+            feature specialized ambush behaviour.
+        </p>
+
+
+        <h3>Component-Based Architecture</h3>
+
+        <p>
+            Gameplay responsibilities are separated into
+            individual systems, including movement,
+            combat, spawning, resource gathering,
+            building capture, and faction skills.
+        </p>
+
+        <p>
+            Player and AI controllers interact with
+            shared gameplay systems, improving code
+            organization and maintainability.
+        </p>
+
+
+        <h3>Event-Driven UI</h3>
+
+        <p>
+            Events notify relevant components when
+            gameplay information changes, allowing
+            the interface to respond to updates in
+            resources, health, actions, and turn state.
+        </p>
+
+
+        <h3>Save and Load System</h3>
+
+        <p>
+            The game uses JSON-based checkpoint saving
+            to store match progression, faction data,
+            troop positions, buildings, resources,
+            fog exploration, and AI state.
+        </p>
+
+        <p>
+            A checkpoint is automatically saved before
+            the player begins their turn, allowing
+            the match to be restored later.
+        </p>
+
+
+        <!-- My Contribution -->
+
+        <h2>My Contribution</h2>
+
+        <p>
+            As the Tech Lead and Technical Artist,
+            my role involved both gameplay development
+            and the visual presentation of the game.
+        </p>
+
+        <h3>Technical Responsibilities</h3>
+
+        <ul>
+
+            <li>
+                Led the technical development
+                of the project.
+            </li>
+
+            <li>
+                Contributed to gameplay system
+                development and integration.
+            </li>
+
+            <li>
+                Worked on gameplay interactions
+                and user interface implementation.
+            </li>
+
+            <li>
+                Supported system integration,
+                debugging, and gameplay testing.
+            </li>
+
+            <li>
+                Maintained communication between
+                the technical and design requirements.
+            </li>
+
+        </ul>
+
+
+        <h3>Technical Art & UI</h3>
+
+        <ul>
+
+            <li>
+                Designed the game's logo and
+                visual identity.
+            </li>
+
+            <li>
+                Created UI icons, buttons,
+                panels, and faction emblems.
+            </li>
+
+            <li>
+                Developed a consistent visual style
+                for menus and gameplay interfaces.
+            </li>
+
+            <li>
+                Focused on visual clarity and
+                readability for mobile devices.
+            </li>
+
+            <li>
+                Integrated visual assets into Unity.
+            </li>
+
+        </ul>
+
+
+        <!-- Development Reflection -->
+
+        <h2>Development Reflection</h2>
+
+        <p>
+            Developing Isletonia strengthened my
+            understanding of gameplay programming,
+            system architecture, and managing
+            interconnected gameplay systems.
+        </p>
+
+        <p>
+            Compared to my previous projects, Isletonia
+            introduced more complex interactions between
+            grid-based movement, faction progression,
+            AI behaviour, resource management, and
+            turn-based gameplay.
+        </p>
+
+        <p>
+            This project also helped me understand
+            the importance of separating system
+            responsibilities, maintaining consistent
+            game state, and developing interfaces
+            that communicate gameplay information
+            clearly to players.
+        </p>
+
+        <p>
+            Working as both Tech Lead and Technical
+            Artist allowed me to improve my technical
+            problem-solving skills while considering
+            the relationship between gameplay
+            functionality and visual presentation.
+        </p>
+
+
+        <!-- Screenshots -->
+
+        <h2>Screenshots</h2>
+
+        <div class="screenshots">
+
+            <figure>
+                <img src="images/isletonia/main-menu.png"
+                     alt="Main Menu"
+                     loading="lazy">
+
+                <figcaption>Main Menu</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/isletonia/faction-selection.png"
+                     alt="Faction Selection"
+                     loading="lazy">
+
+                <figcaption>Faction Selection</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/isletonia/gameplay.png"
+                     alt="Gameplay"
+                     loading="lazy">
+
+                <figcaption>Core Gameplay</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/isletonia/skill-list.png"
+                     alt="Skill System"
+                     loading="lazy">
+
+                <figcaption>Skill System</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/isletonia/goblin-ambush.png"
+                     alt="Goblin Ambush"
+                     loading="lazy">
+
+                <figcaption>Goblin Ambush</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/isletonia/victory.png"
+                     alt="Victory Screen"
+                     loading="lazy">
+
+                <figcaption>Victory Screen</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/isletonia/how-to-play.png"
+                     alt="How To Play"
+                     loading="lazy">
+
+                <figcaption>How To Play</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/isletonia/credits.png"
+                     alt="Credits"
+                     loading="lazy">
+
+                <figcaption>Credits</figcaption>
+            </figure>
+
+        </div>
+
+
+        <!-- Play the Game -->
+
+        <h2>Play the Game</h2>
+
+        <p>
+            Isletonia is available for Android devices.
+        </p>
+
+        <a class="play-link"
+           href="YOUR_ITCH_IO_LINK"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            Play on itch.io
+
+        </a>
+
+    </section>
+
+
+    <footer>
+
+        <a href="index.html">
+            ← Back to Portfolio
+        </a>
+
+    </footer>
+
+</body>
+
+</html>
