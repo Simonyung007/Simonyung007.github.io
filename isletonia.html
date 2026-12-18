@@ -308,173 +308,327 @@
         </ul>
 
 
-        <!-- Technical Implementation -->
-
-        <h2>Technical Implementation</h2>
-
-        <h3>Hexagonal Grid System</h3>
-
-        <p>
-            The game uses a hexagonal grid with row-offset
-            coordinates. A dictionary-based tile lookup
-            allows tiles to be retrieved directly using
-            their grid coordinates.
-        </p>
-
-        <p>
-            Each tile stores terrain information,
-            resources, troop occupancy, and building
-            occupancy to support gameplay interactions.
-        </p>
-
-
-        <h3>Movement and Pathfinding</h3>
-
-        <p>
-            The navigation system calculates valid routes
-            between hexagonal tiles while considering
-            movement limits, terrain restrictions,
-            and tile occupancy.
-        </p>
-
-
-        <h3>Turn Management</h3>
-
-        <p>
-            The turn management system controls faction
-            turn order, player action availability,
-            AI turns, and overall match progression.
-        </p>
-
-
-        <h3>Artificial Intelligence</h3>
-
-        <p>
-            AI-controlled factions use a decision-making
-            system to select actions based on their
-            current faction state.
-        </p>
-
-        <p>
-            The AI manages troop movement, resource
-            gathering, territory capture, recruitment,
-            and combat-related actions. Goblins also
-            feature specialized ambush behaviour.
-        </p>
-
-
-        <h3>Component-Based Architecture</h3>
-
-        <p>
-            Gameplay responsibilities are separated into
-            individual systems, including movement,
-            combat, spawning, resource gathering,
-            building capture, and faction skills.
-        </p>
-
-        <p>
-            Player and AI controllers interact with
-            shared gameplay systems, improving code
-            organization and maintainability.
-        </p>
-
-
-        <h3>Event-Driven UI</h3>
-
-        <p>
-            Events notify relevant components when
-            gameplay information changes, allowing
-            the interface to respond to updates in
-            resources, health, actions, and turn state.
-        </p>
-
-
-        <h3>Save and Load System</h3>
-
-        <p>
-            The game uses JSON-based checkpoint saving
-            to store match progression, faction data,
-            troop positions, buildings, resources,
-            fog exploration, and AI state.
-        </p>
-
-        <p>
-            A checkpoint is automatically saved before
-            the player begins their turn, allowing
-            the match to be restored later.
-        </p>
-
-
         <!-- My Contribution -->
 
         <h2>My Contribution</h2>
-
+        
         <p>
-            As the Tech Lead and Technical Artist,
-            my role involved both gameplay development
-            and the visual presentation of the game.
+            As the Tech Lead and Technical Artist of BerSerKer Studios,
+            I was primarily responsible for the game's UI/UX design,
+            technical art, visual presentation, and asset optimization.
+            I also made the final decisions regarding the selection
+            of art assets used in the project.
         </p>
-
-        <h3>Technical Responsibilities</h3>
-
+        
+        <p>
+            My responsibilities involved both creative and technical work,
+            ensuring that the game's visual elements were consistent,
+            functional, and suitable for mobile devices.
+        </p>
+        
+        
+        <h3>1. Art Direction & Documentation</h3>
+        
+        <p>
+            I established the visual direction of Isletonia and prepared
+            the Art Bible to maintain consistency throughout development.
+        </p>
+        
         <ul>
-
             <li>
-                Led the technical development
-                of the project.
+                Prepared and maintained the Art Bible as a visual
+                reference for the team.
             </li>
-
+        
             <li>
-                Contributed to gameplay system
-                development and integration.
+                Established the flat-textured and low-poly 3D art style
+                to create a stylized board game appearance.
             </li>
-
+        
             <li>
-                Worked on gameplay interactions
-                and user interface implementation.
+                Selected Hexaplex as the main typeface to complement
+                the game's geometric and hexagonal visual identity.
             </li>
-
+        
             <li>
-                Supported system integration,
-                debugging, and gameplay testing.
+                Established the colour palette using warm earth tones
+                for the environment and muted slate blue for the
+                majority of interface elements.
             </li>
-
+        
             <li>
-                Maintained communication between
-                the technical and design requirements.
+                Made the final decisions on art assets to maintain
+                visual consistency across the project.
             </li>
-
         </ul>
-
-
-        <h3>Technical Art & UI</h3>
-
+        
+        
+        <h3>2. 3D Asset Preparation & Modification</h3>
+        
+        <p>
+            As our team did not have a dedicated artist, I was responsible
+            for sourcing, preparing, and modifying most of the 2D and
+            3D assets used in the game.
+        </p>
+        
         <ul>
-
             <li>
-                Designed the game's logo and
-                visual identity.
+                Sourced external assets primarily from Sketchfab
+                and KayKit.
             </li>
-
+        
             <li>
-                Created UI icons, buttons,
-                panels, and faction emblems.
+                Reduced the polygon count of selected 3D models
+                using Blender to maintain a suitable polygon budget
+                for mobile devices.
             </li>
-
+        
             <li>
-                Developed a consistent visual style
-                for menus and gameplay interfaces.
+                Prepared colour variations for different factions
+                to improve visual recognition during gameplay.
             </li>
-
+        
             <li>
-                Focused on visual clarity and
-                readability for mobile devices.
+                Ensured that sourced assets followed the established
+                art direction before integrating them into the project.
             </li>
-
+        </ul>
+        
+        <p>
+            The faction colour scheme was designed to help players
+            distinguish units and territories more easily:
+        </p>
+        
+        <ul>
+            <li><strong>Humans:</strong> Red</li>
+            <li><strong>Elves:</strong> Yellow</li>
+            <li><strong>Lizardmen:</strong> Blue</li>
+            <li><strong>Goblins:</strong> Green</li>
+        </ul>
+        
+        
+        <h3>3. UI/UX Design & Implementation</h3>
+        
+        <p>
+            I was responsible for designing the game's user interface,
+            focusing on visual hierarchy, readability, consistency,
+            and usability on mobile devices.
+        </p>
+        
+        <ul>
             <li>
-                Integrated visual assets into Unity.
+                Created the Isletonia game logo and BerSerKer Studios logo.
             </li>
-
+        
+            <li>
+                Created UI assets including icons, buttons, panels,
+                faction emblems, and interface decorations.
+            </li>
+        
+            <li>
+                Designed the layout and composition of the game's
+                menus and interface panels.
+            </li>
+        
+            <li>
+                Designed and implemented interface elements in Unity
+                while maintaining a consistent visual style.
+            </li>
+        </ul>
+        
+        <p>
+            The screens I designed include:
+        </p>
+        
+        <ul>
+            <li>Main Menu</li>
+            <li>Faction Selection Screen</li>
+            <li>Gameplay HUD</li>
+            <li>Skill and Resource Panels</li>
+            <li>Battle Result Screen</li>
+            <li>Settings Screen</li>
+            <li>Credits Screen</li>
+            <li>How to Play Screen (Tutorial)</li>
+        </ul>
+        
+        
+        <h3>4. Procedural Animation</h3>
+        
+        <p>
+            I developed runtime animations to improve gameplay feedback
+            and reinforce the board game-inspired visual style.
+        </p>
+        
+        <ul>
+            <li>
+                Developed board game-inspired unit movement animations
+                to make troops behave visually like board game pieces.
+            </li>
+        
+            <li>
+                Implemented a pop-selection animation using squash
+                and stretch techniques to provide feedback when
+                selecting objects.
+            </li>
+        
+            <li>
+                Used C# coroutines in Unity to control animation
+                timing and transitions.
+            </li>
+        </ul>
+        
+        
+        <h3>5. Visual Effects & Shader Development</h3>
+        
+        <p>
+            I developed environmental and gameplay visual effects
+            to improve visual feedback, readability, and the overall
+            atmosphere of the game.
+        </p>
+        
+        <p>
+            These effects were implemented using a combination of
+            custom shader code, Unity Particle Systems, post-processing,
+            and runtime UI elements.
+        </p>
+        
+        <h4>Environmental Effects</h4>
+        
+        <ul>
+            <li>
+                Created water texture distortion to simulate
+                animated ocean movement.
+            </li>
+        
+            <li>
+                Developed shoreline effects around the island.
+            </li>
+        
+            <li>
+                Added cloud shadows across the game map to improve
+                environmental depth.
+            </li>
+        
+            <li>
+                Added animated seagulls above resource tiles
+                to make the environment feel more dynamic.
+            </li>
+        </ul>
+        
+        <h4>Gameplay Visual Feedback</h4>
+        
+        <ul>
+            <li>
+                Created visual borders to indicate village
+                healing areas.
+            </li>
+        
+            <li>
+                Implemented floating damage numbers above units
+                to communicate combat results.
+            </li>
+        
+            <li>
+                Implemented floating resource indicators to provide
+                feedback when resources are collected.
+            </li>
+        
+            <li>
+                Created particle effects for unit upgrades
+                and village capture events.
+            </li>
+        
+            <li>
+                Used post-processing effects to highlight
+                selected units and improve visual recognition.
+            </li>
+        </ul>
+        
+        
+        <h3>6. Mobile Asset & Rendering Optimization</h3>
+        
+        <p>
+            Since Isletonia was developed for Android devices,
+            I considered mobile hardware limitations when preparing
+            assets and configuring visual effects.
+        </p>
+        
+        <ul>
+            <li>
+                Reduced the polygon count of selected 3D assets
+                using Blender.
+            </li>
+        
+            <li>
+                Organized selected 2D assets into Unity Sprite Atlases
+                to support more efficient sprite rendering.
+            </li>
+        
+            <li>
+                Resized selected textures and UI assets to suitable
+                resolutions for mobile devices.
+            </li>
+        
+            <li>
+                Adjusted camera near and far clipping planes to
+                improve shadow quality and reduce visible pixelation.
+            </li>
+        </ul>
+        
+        
+        <h3>7. Programming & Technical Support</h3>
+        
+        <p>
+            In addition to my technical art responsibilities,
+            I implemented supporting game systems and assisted
+            my teammates in resolving technical issues.
+        </p>
+        
+        <h4>Save & Load System</h4>
+        
+        <p>
+            I developed the save slot system, allowing players
+            to save their game progress and continue their
+            previous sessions.
+        </p>
+        
+        <ul>
+            <li>
+                Implemented save slot functionality.
+            </li>
+        
+            <li>
+                Implemented game progress saving and restoration.
+            </li>
+        
+            <li>
+                Integrated the save and load functionality
+                with the game's existing systems.
+            </li>
+        </ul>
+        
+        <h4>Application Focus Management</h4>
+        
+        <p>
+            I implemented an application focus management system
+            to prevent gameplay from continuing when the application
+            loses focus or is running in the background.
+        </p>
+        
+        <h4>Mobile Input & Camera Support</h4>
+        
+        <p>
+            I assisted my teammate in troubleshooting and improving
+            the touch input controller used with the game's
+            orthographic isometric camera.
+        </p>
+        
+        <ul>
+            <li>Assisted with swipe-based camera movement.</li>
+        
+            <li>Assisted with touch-based zoom functionality.</li>
+        
+            <li>Helped resolve camera navigation and input issues.</li>
         </ul>
 
 
@@ -483,37 +637,40 @@
         <h2>Development Reflection</h2>
 
         <p>
-            Developing Isletonia strengthened my
-            understanding of gameplay programming,
-            system architecture, and managing
-            interconnected gameplay systems.
+            Developing Isletonia gave me the opportunity to work
+            beyond traditional gameplay programming by taking on
+            both technical leadership and technical art responsibilities.
         </p>
-
+        
         <p>
-            Compared to my previous projects, Isletonia
-            introduced more complex interactions between
-            grid-based movement, faction progression,
-            AI behaviour, resource management, and
-            turn-based gameplay.
+            One of the main challenges was balancing visual quality,
+            gameplay readability, and mobile hardware limitations.
+            This required careful consideration of polygon counts,
+            texture resolutions, interface layouts, rendering settings,
+            and visual effects.
         </p>
-
+        
         <p>
-            This project also helped me understand
-            the importance of separating system
-            responsibilities, maintaining consistent
-            game state, and developing interfaces
-            that communicate gameplay information
-            clearly to players.
+            Through this project, I gained practical experience in
+            custom shader development, coroutine-based animations,
+            particle effects, dynamic gameplay UI, and mobile
+            asset optimization.
         </p>
-
+        
         <p>
-            Working as both Tech Lead and Technical
-            Artist allowed me to improve my technical
-            problem-solving skills while considering
-            the relationship between gameplay
-            functionality and visual presentation.
+            I also strengthened my programming skills by developing
+            the save and load system, implementing application focus
+            management, and assisting with mobile input and camera
+            functionality.
         </p>
-
+        
+        <p>
+            Working as both Tech Lead and Technical Artist helped me
+            understand the relationship between programming, art,
+            usability, and performance. It also improved my ability
+            to communicate technical requirements, solve problems,
+            and collaborate with other developers.
+        </p>
 
         <!-- Screenshots -->
 
