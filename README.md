@@ -26,9 +26,9 @@
      ">
 
 <p>
-  Hello! I am a student pursuing a Bachelor of Game Development (Honours) 
+  Hello! I am a student currently pursuing a Bachelor of Game Development (Hons) 
   at the University of Wollongong, specializing in Game Technology.
-  with a strong interest in gameplay programming and creating interactive
+  With a strong interest in gameplay programming and creating interactive
   game systems.
 </p>
 
