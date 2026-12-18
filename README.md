@@ -64,7 +64,7 @@ score within a limited number of turns.
 - [🎮 Play on itch.io](YOUR_ISLETONIA_ITCH_IO_LINK)
 - [📖 More Info](isletonia.html)
 
-[![Isletonia Cover](images/isletonia/main-menu.png)](isletonia.html)
+[![Isletonia Cover](images/isletonia/cover.png)](isletonia.html)
 
 ---
 
